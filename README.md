@@ -1,20 +1,27 @@
-IndexGIXS is software to index grazing-incidence x-ray scattering patterns of molecular and nanostructured thin films, as obtained on x-ray area detectors such as CCDs, pixel array detectors and others. Many generic detector formats based on TIFF are supported, as well as beamline specific formats. 
+# simGIXS - simulation of GIWAXS images
 
-For further information and a program description please consult the following open access papers:
+### software
+simGIXS was written for scilab-2027.0.0 which is available for free at scilab.org
 
-"Probing Functional Thin Films with Grazing Incidence X-Ray Scattering: The Power of Indexing", Crystals 2025, 15, 63.   
-https://doi.org/10.3390/cryst15010063
+### basic steps for simulating a new structure
 
-"indexGIXS – software for visualizing and interactive indexing of grazing-incidence scattering data", J. Appl. Cryst. (2026). 59, 960–967.
-https://doi.org/10.1107/S1600576726002608
+1. find a CIF file of the molecule to simulate
+2. calculate an hkl file of the diffraction intensities with CCDC Mercury
+3. specify CIF and hkl file
+4. choose a growth plane (HKL) for the molecular film
+5. choose a detector (Pilatus 200k as used at D-line, Eiger 1M as used at RUCSAXS)
 
-Detailed strategies to find an indexation for the surface unit cell of low-symmetry molecular thin films are discussed in
-"Indexing 2D Powders and Lagrange-Gauss Reduction", Crystals 2026, 16, 43    https://doi.org/10.3390/cryst16010043
+You can modify (HKL), the x-ray wavelength, the sample-detector distance, ... and see how the image changes
+Click "cancel" or close the input window to end the program
 
-If you use indexGIXS for your research, please cite these papers.  
+### Introducing a new detector
 
-Installation: IndexGIXS is based on the free Scilab software which is open source and can be downloaded at www.scilab.org. Scilab also provides an interactive development environment and extensive documentation. IndexGIXS version 3A features a major clean-up and improvement to the code. 
+The looks of the image are dependend on the detector size (M,N), the pixel size (pix), and the parameters of the Gaussian spot (var for the variamce, w for the area over which the Gaussian is calculated, typically 2*var. The spot size stays fixed and does not vary with the sample-detector distance.
 
-Compatibility: Version 3A is compatible with the current Scilab distribution scilab-2026.0.1 on Windows 10 and Windows 11 including the Home and Pro editions. There is an issue with the new Scilab graphics engine in the Windows 11 Enterprise edition - I recommend rolling back to the earlier Scilab version scilab-2023.1.0 which is still available at www.scilab.org as legacy code and has remained compatible with Windows 11 Enterprise, albeit with slower graphics. 
+The calculation requires that there is a clean side area given by 0 < x0,z0 and M,N < M+100,N+100 so make sure that w<x0,z0 and w<100. This "safe zone" prevents a lot of checking whether the Gaussian spot is within the plotting area, and thus is speeding up the image synthesis.
 
-If you are more comfortable in the python world, check out my new development project indexGIXS.py.
+### Reference
+
+Please cite my preprint https://chemrxiv.org/doi/full/10.26434/chemrxiv.15013849/v1, if you make use of this work. The associated paper is currently under review.
+
+
