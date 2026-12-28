@@ -1,7 +1,7 @@
 # simGIXS - simulation of GIWAXS images
 
 ### software
-simGIXS was written for scilab-2027.0.0 which is available for free at scilab.org
+simGIXS-D.sce was written for scilab-2027.0.0 which is available for free at scilab.org
 
 ### application examples
 simGIXS is preset to generate the scattering image for a POPOP(102) molecular film. The associated files POPOP.cif and POPOP.hkl are also in this folder.
