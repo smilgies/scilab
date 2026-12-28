@@ -1,3 +1,4 @@
+### indexGIXS-3b for Scilab-2026.1.0
 ## How to get started:
 - Download the indexGIXS folder to your computer
 - Open the indexGIXS folder in the Scilab File Browser 
