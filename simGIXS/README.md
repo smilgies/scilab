@@ -5,7 +5,7 @@ simGIXS-D.sce was written for scilab-2027.0.0 which is available for free at sci
 
 ### application examples
 simGIXS is preset to generate the scattering image for a POPOP(102) molecular film. The associated files POPOP.cif and POPOP.hkl are also in this folder.
-By clicking "ok" the simulated GIEAXS image is generated. A second example for C8-BTBT is also provided.
+By clicking "ok" the simulated GISAXS image is generated. A second example for C8-BTBT is also provided.
 
 You can modify (HKL), the x-ray wavelength, the sample-detector distance, ... and see how the image changes.
 Click "cancel" or close the input window to end the program. The file simGIXS examples.pdf shows the input menu and what the images should look like.
