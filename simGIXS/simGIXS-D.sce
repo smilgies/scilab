@@ -1,5 +1,5 @@
 /////////////////
-// simGIXS-C
+// simGIXS-D
 
 // simulation of GISAXS images
 // author: Detlef Smilgies    nov-2026
