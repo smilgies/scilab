@@ -4,9 +4,12 @@
 
 // Script performs the Dirichlet normalization:
 // a <= b <= c and angles either all acute or all obtuse
-// and checks whether the cell can be further reduced 
-// [Dirichlet 1850]
-// The conditions are often ascribed to Niggli who cites Dirichlet's work.
+// and checks whether the cell can be further reduced [Dirichlet 1850]
+//
+// Eisenstein [1851] improved on Dirichlet's work by systematically investigating all special cases
+// The conditions are often ascribed to Niggli who correlated the Dirichlet-Eisenstein classification
+// with the associated Bravais lattices into 44 cases. Gruber, Mighell and others devised programs
+// to find the reduced unit cell and the associated Bravais type.
 
 // The script should be performed for surface unit cells and unit cells from
 // literature in order to provide a properly normalized set of lattice parameters
