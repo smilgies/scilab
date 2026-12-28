@@ -7,7 +7,7 @@ simGIXS was written for scilab-2027.0.0 which is available for free at scilab.or
 simGIXS is preset to generate the scattering image for a POPOP(102) molecular film. The associated files POPOP.cif and POPOP.hkl are also in this folder.
 By clicking "ok" the simulated GIEAXS image is generated. A second example for C8-BTBT is also provided.
 
-You can modify (HKL), the x-ray wavelength, the sample-detector distance, ... and see how the image changes
+You can modify (HKL), the x-ray wavelength, the sample-detector distance, ... and see how the image changes.
 Click "cancel" or close the input window to end the program. The file simGIXS examples.pdf shows the input menu and what the images should look like.
 Further detail can be found in the reference below.
 
@@ -18,11 +18,6 @@ Further detail can be found in the reference below.
 3. specify CIF and hkl file
 4. choose a growth plane (HKL) for the molecular film
 5. choose a detector (Pilatus 200k as used at D-line, Eiger 1M as used at RUCSAXS)
-
-You can modify (HKL), the x-ray wavelength, the sample-detector distance, ... and see how the image changes
-Click "cancel" or close the input window to end the program.
-
-Application examples are shown in simGIXS examples.pdf
 
 ### Introducing a new detector
 
